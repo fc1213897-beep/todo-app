@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>我的待办</title>
+    <!-- 引入样式表 -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- 应用主区域：把相关内容包在一起，便于理解和排版 -->
+    <main class="app">
+      <h1>我的待办</h1>
+
+      <!-- 添加任务区域：输入框 + 按钮（添加逻辑在 app.js 中） -->
+      <section class="add-section" aria-label="添加任务">
+        <label class="field-label" for="todo-input">新任务</label>
+        <div class="add-row">
+          <input
+            type="text"
+            id="todo-input"
+            name="todo"
+            placeholder="请输入任务内容"
+            autocomplete="off"
+          />
+          <button type="button" id="add-btn">添加</button>
+        </div>
+      </section>
+
+      <!-- 任务列表区域：条目由 app.js 在点击「添加」时动态插入 -->
+      <section class="list-section" aria-label="任务列表">
+        <h2 class="list-heading">任务列表</h2>
+        <ul id="todo-list" class="todo-list"></ul>
+      </section>
+    </main>
+
+    <!-- 引入脚本（放在 body 末尾，便于操作已渲染的 DOM） -->
+    <script src="app.js"></script>
+  </body>
+</html>
